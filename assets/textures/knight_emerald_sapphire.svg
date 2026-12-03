@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" shape-rendering="crispEdges">
+<!-- Base skin and armor texture for the standard 64x64 Minecraft skin layout. -->
+<g id="base-skin" fill="#8b5a3c">
+  <rect x="0" y="0" width="64" height="64" fill="none"/>
+  <rect x="8" y="8" width="8" height="8" fill="#c98e68"/>
+  <rect x="16" y="8" width="8" height="8" fill="#b87454"/>
+  <rect x="0" y="8" width="8" height="8" fill="#b87454"/>
+  <rect x="24" y="8" width="8" height="8" fill="#9d6048"/>
+  <rect x="8" y="0" width="8" height="8" fill="#6b3b2a"/>
+  <rect x="16" y="0" width="8" height="8" fill="#6b3b2a"/>
+  <rect x="8" y="10" width="2" height="2" fill="#2b1b19"/>
+  <rect x="14" y="10" width="2" height="2" fill="#2b1b19"/>
+  <rect x="10" y="13" width="4" height="1" fill="#75402f"/>
+  <rect x="20" y="20" width="8" height="12" fill="#b87454"/>
+  <rect x="16" y="20" width="4" height="12" fill="#9d6048"/>
+  <rect x="28" y="20" width="4" height="12" fill="#9d6048"/>
+  <rect x="32" y="20" width="8" height="12" fill="#75402f"/>
+  <rect x="4" y="20" width="8" height="12" fill="#b87454"/>
+  <rect x="0" y="20" width="4" height="12" fill="#9d6048"/>
+  <rect x="8" y="20" width="4" height="12" fill="#9d6048"/>
+  <rect x="36" y="52" width="4" height="12" fill="#b87454"/>
+  <rect x="32" y="52" width="4" height="12" fill="#9d6048"/>
+  <rect x="40" y="52" width="4" height="12" fill="#9d6048"/>
+  <rect x="20" y="52" width="4" height="12" fill="#b87454"/>
+  <rect x="16" y="52" width="4" height="12" fill="#9d6048"/>
+  <rect x="24" y="52" width="4" height="12" fill="#9d6048"/>
+</g>
+<!-- Sapphire helmet shell, visor, and neck guards. -->
+<g id="sapphire-helmet">
+  <path fill="#123b78" d="M0 8h8V4h24v4h8v8H0z"/>
+  <path fill="#1d63a5" d="M8 8h16v8H8zM16 0h8v8h-8z"/>
+  <path fill="#0b244c" d="M0 8h8v8H0zM24 8h8v8h-8zM8 14h16v2H8z"/>
+  <path fill="#6fc8e8" d="M10 10h4v2h-4zM18 10h4v2h-4z"/>
+  <path fill="#d84148" d="M4 6h4v2H4zM24 6h4v2h-4z"/>
+  <path fill="#16325c" d="M16 16h8v4h-8z"/>
+</g>
+<!-- Emerald chest plate with gold trim and ruby engravings. -->
+<g id="emerald-chest">
+  <path fill="#087a62" d="M16 20h4v-2h4v2h4v-2h4v2h4v12H16z"/>
+  <path fill="#15b58b" d="M20 20h4v12h-4zM28 20h4v12h-4z"/>
+  <path fill="#06483e" d="M16 20h4v12h-4zM32 20h4v12h-4zM20 30h12v2H20z"/>
+  <path fill="#d5ae4a" d="M16 20h20v2H16zM16 30h20v2H16zM24 20h4v12h-4z"/>
+  <path fill="#9d2638" d="M18 23h2v2h-2zM30 23h2v2h-2zM18 27h2v2h-2zM30 27h2v2h-2z"/>
+  <path fill="#ed5360" d="M18 23h1v1h-1zM30 23h1v1h-1zM18 27h1v1h-1zM30 27h1v1h-1z"/>
+  <path fill="#0a9274" d="M20 22h4v2h-4zM28 22h4v2h-4zM20 26h4v2h-4zM28 26h4v2h-4z"/>
+</g>
+<!-- Emerald gauntlets with ruby cuffs. -->
+<g id="emerald-arms">
+  <path fill="#087a62" d="M0 20h12v12H0zM32 20h12v12H32z"/>
+  <path fill="#15b58b" d="M4 20h4v12H4zM36 20h4v12h-4z"/>
+  <path fill="#06483e" d="M0 20h4v12H0zM8 20h4v12H8zM32 20h4v12h-4zM40 20h4v12h-4z"/>
+  <path fill="#d5ae4a" d="M0 30h12v2H0zM32 30h12v2H32z"/>
+  <path fill="#9d2638" d="M2 28h3v2H2zM37 28h3v2h-3z"/>
+  <path fill="#ed5360" d="M3 28h1v1H3zM38 28h1v1h-1z"/>
+</g>
+<!-- Sapphire greaves and emerald boots. -->
+<g id="sapphire-legs">
+  <path fill="#123b78" d="M0 20h12v12H0zM16 52h12v12H16z"/>
+  <path fill="#1d63a5" d="M4 20h4v12H4zM20 52h4v12h-4z"/>
+  <path fill="#0b244c" d="M0 20h4v12H0zM8 20h4v12H8zM16 52h4v12h-4zM24 52h4v12h-4z"/>
+  <path fill="#d5ae4a" d="M0 30h12v2H0zM16 62h12v2H16z"/>
+  <path fill="#087a62" d="M4 28h4v2H4zM20 60h4v2h-4z"/>
+  <path fill="#9d2638" d="M8 24h2v2H8zM24 56h2v2h-2z"/>
+</g>
+<!-- Outer armor layer panels. -->
+<g id="armor-overlay">
+  <path fill="#0d9a78" d="M40 8h8v8h-8zM48 8h8v8h-8zM56 8h8v8h-8z"/>
+  <path fill="#06483e" d="M40 8h4v8h-4zM56 8h4v8h-4z"/>
+  <path fill="#d5ae4a" d="M44 14h16v2H44z"/>
+  <path fill="#9d2638" d="M48 10h4v2h-4z"/>
+  <path fill="#ed5360" d="M49 10h2v1h-2z"/>
+  <path fill="#0d9a78" d="M20 36h8v12h-8zM16 36h4v12h-4zM28 36h4v12h-4z"/>
+  <path fill="#06483e" d="M16 36h4v12h-4zM28 36h4v12h-4z"/>
+  <path fill="#d5ae4a" d="M16 46h16v2H16z"/>
+  <path fill="#9d2638" d="M22 38h4v3h-4z"/>
+  <path fill="#ed5360" d="M23 38h2v1h-2z"/>
+  <path fill="#0d9a78" d="M44 48h8v12h-8zM52 48h8v12h-8z"/>
+  <path fill="#06483e" d="M44 48h4v12h-4zM56 48h4v12h-4z"/>
+  <path fill="#d5ae4a" d="M44 58h16v2H44z"/>
+  <path fill="#9d2638" d="M48 50h4v3h-4zM52 50h4v3h-4z"/>
+  <path fill="#ed5360" d="M49 50h2v1h-2zM53 50h2v1h-2z"/>
+</g>
+<!-- Jade sword on the back: handle, guard, and blade on the back-facing UV panels. -->
+<g id="jade-sword">
+  <path fill="#4a2b24" d="M34 22h2v8h-2zM30 28h6v2h-6z"/>
+  <path fill="#c9953d" d="M30 28h8v2h-8z"/>
+  <path fill="#0b765f" d="M36 18h4v10h-4zM40 12h4v16h-4zM44 8h4v20h-4z"/>
+  <path fill="#32c79b" d="M40 14h2v12h-2zM44 10h2v16h-2z"/>
+  <path fill="#075044" d="M44 8h4v4h-4zM44 26h4v2h-4z"/>
+  <path fill="#d5ae4a" d="M34 16h2v4h-2z"/>
+  <path fill="#9d2638" d="M34 16h2v2h-2z"/>
+</g>
+</svg>
